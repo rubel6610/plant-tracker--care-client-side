@@ -5,4 +5,4 @@ module.exports = {
   daisyui: {
     themes: ["light", "dark", "cupcake"], // তুমি চাইলে আরও দিতে পারো
   }
-}
+};
